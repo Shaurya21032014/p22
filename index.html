@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>object</title>
+</head>
+
+<body>
+    <h1 id="result"></h1>
+    <h1 id="result2"></h1>
+
+    <script>
+        var player = {
+            name: "Messi",
+            age: "39",
+            nationality: "Argentia",
+            clubs: ["Barca", "psg ", "miami"]
+
+        }
+
+        document.getElementById("result").innerHTML = player.clubs[0]
+
+        player.nationality = "spanish"
+        document.getElementById("result2").innerHTML = player.nationality
+
+        console.log(Object.keys(player))
+        console.log(Object.values(player))
+        console.log(Object.entries(player))
+
+        console.log(player.hasOwnProperty("clubs"))
+
+        var footballClubs = player.clubs
+
+        for (i = footballClubs.length - 1; i >= 0; i--) {
+            var text = "Messi plays for" + footballClubs[i] + "<br>"
+            document.write(text)
+        }
+    </script>
+</body>
+
+</html>
